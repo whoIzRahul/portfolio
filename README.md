@@ -1,6 +1,6 @@
-# portfolio
+# Portfolio
 
-portfolio for rahuley
+Portfolio for Rahul
 
 ## Getting Started
 

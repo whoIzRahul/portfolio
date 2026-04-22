@@ -50,7 +50,7 @@ const Logo = () => (
     className="mr-2 flex items-center gap-0.5 px-2 py-1 font-mono text-sm font-semibold tracking-tight"
   >
     <span className="text-slate-400 dark:text-slate-500">&lt;</span>
-    <span className="text-slate-900 dark:text-white">rahuley</span>
+    <span className="text-slate-900 dark:text-white">rahul</span>
     <span className="text-emerald-500">&nbsp;/&gt;</span>
   </a>
 );
