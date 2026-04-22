@@ -125,7 +125,7 @@ export const Contact = () => {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="mt-16 text-sm text-slate-400 dark:text-slate-600"
         >
-          Based in Kathmandu, Nepal · Available for remote work worldwide
+          Based in Pokhara, Nepal · Available for remote work worldwide
         </motion.p>
       </div>
     </section>

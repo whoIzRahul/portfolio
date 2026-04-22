@@ -1,3 +1,4 @@
+import { Blob } from '@/components/common';
 import {
   Nav,
   Hero,
@@ -8,14 +9,6 @@ import {
   Contact,
   Footer,
 } from '@/components/sections';
-
-const Blob = ({ className, gradient }: { className: string; gradient: string }) => (
-  <div
-    aria-hidden="true"
-    className={`pointer-events-none absolute rounded-full ${className}`}
-    style={{ background: gradient }}
-  />
-);
 
 export default function Home() {
   return (
@@ -88,7 +81,7 @@ export default function Home() {
         </div>
 
         {/* ── Contact ── */}
-        <div className="relative bg-slate-100/70 dark:bg-white/2.5">
+        <div className="relative bg-gray-200/20 dark:bg-white/2.5">
           <Blob
             className="top-8 -left-44 h-160 w-160"
             gradient="radial-gradient(circle, rgba(14,165,233,0.14) 0%, transparent 65%)"

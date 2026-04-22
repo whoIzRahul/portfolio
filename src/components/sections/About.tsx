@@ -40,7 +40,7 @@ const INFO_CARDS = [
       </svg>
     ),
     label: 'Currently',
-    value: 'Softup LLC',
+    value: 'Unaffiliated',
   },
   {
     icon: (

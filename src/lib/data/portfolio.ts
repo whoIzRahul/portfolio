@@ -3,18 +3,18 @@ export const PERSON = {
   title: 'Fullstack Developer',
   email: 'jshwlrahul@gmail.com',
   github: 'https://github.com/whoIzRahul',
-  location: 'Kathmandu, Nepal',
+  location: 'Pokhara, Nepal',
 };
 
 export const BIO =
-  "Three years building production web apps end-to-end — REST APIs, database schemas, React frontends. Currently at Softup LLC where I've shipped 13+ client projects across e-commerce, media, nonprofits, and consulting.";
+  "Three years building production web apps end-to-end — REST APIs, database schemas, React frontends. I've shipped 13+ client projects across e-commerce, media, nonprofits, and consulting.";
 
 export const EXPERIENCE = [
   {
     company: 'Softup LLC',
     companyUrl: 'https://softup.io',
     role: 'Fullstack Developer',
-    period: '2023 — Present',
+    period: '2023 — 2026',
     description:
       'Building and owning full-stack client projects from initial architecture to deployment. Work spans e-commerce platforms, organizational websites, news portals, and consulting firm sites.',
     stack: ['Next.js', 'React', 'TypeScript', 'Node.js', 'PostgreSQL', 'Tailwind CSS'],

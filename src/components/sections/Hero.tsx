@@ -28,7 +28,7 @@ const CODE_LINES = [
   </>,
   <>
     &nbsp;&nbsp;{prop('location')}
-    {muted(':')} {str('"Kathmandu, Nepal"')}
+    {muted(':')} {str('"Pokhara, Nepal"')}
     {muted(',')}
   </>,
   <>
@@ -168,7 +168,7 @@ export const Hero = () => {
             className="hidden lg:block"
           >
             {/* Window chrome */}
-            <div className="overflow-hidden rounded-2xl border border-slate-700/60 bg-[#0d1117] shadow-2xl shadow-black/20">
+            <div className="bg-dark overflow-hidden rounded-2xl border border-slate-700/60 shadow-2xl shadow-black/20">
               <div className="flex items-center gap-2 border-b border-slate-700/50 bg-slate-800/70 px-4 py-3">
                 <span className="h-3 w-3 rounded-full bg-red-500/80" />
                 <span className="h-3 w-3 rounded-full bg-yellow-500/80" />
@@ -196,19 +196,6 @@ export const Hero = () => {
                 ))}
               </motion.div>
             </div>
-
-            {/* Floating badge below window */}
-            <motion.div
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 1.8, duration: 0.4 }}
-              className="dark:bg-dark-card mt-4 ml-auto flex w-fit items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 shadow dark:border-slate-800"
-            >
-              <span className="pulse-glow h-2 w-2 rounded-full bg-emerald-500" />
-              <span className="text-xs font-medium text-slate-600 dark:text-slate-400">
-                Open to opportunities
-              </span>
-            </motion.div>
           </motion.div>
         </div>
       </div>
