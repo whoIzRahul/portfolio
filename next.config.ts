@@ -1,7 +1,7 @@
 import { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
-  output: 'standalone', // export
+  output: 'export', // export
 };
 
 export default nextConfig;
